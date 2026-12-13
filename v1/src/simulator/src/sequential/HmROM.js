@@ -6,12 +6,12 @@ import HmMemory from './HmMemory'
  */
 export default class HmROM extends HmMemory {
     constructor(
-        x, y, scope = globalScope, dir = 'RIGHT',
+        x, y, scope = globalScope,
         addressWidth = 2, dataWidth = 4, data = null,
         hasEnable = false, isSynchronous = false, isBusMode = false,
         enablePolarity = 'high', outputType = 'pushpull'
     ) {
-        super(x, y, scope, dir, addressWidth, dataWidth, data,
+        super(x, y, scope, addressWidth, dataWidth, data,
             hasEnable, isSynchronous, isBusMode,
             enablePolarity, outputType)
     }

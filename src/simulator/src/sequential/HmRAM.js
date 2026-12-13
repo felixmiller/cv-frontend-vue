@@ -15,13 +15,13 @@ const snap10 = v => Math.round(v / 10) * 10
 
 export default class HmRAM extends HmMemory {
     constructor(
-        x, y, scope = globalScope, dir = 'RIGHT',
+        x, y, scope = globalScope,
         addressWidth = 2, dataWidth = 4, data = null,
         hasEnable = false, isSynchronous = false, isBusMode = false,
         enablePolarity = 'high', outputType = 'pushpull',
         isVolatile = false
     ) {
-        super(x, y, scope, dir, addressWidth, dataWidth, data,
+        super(x, y, scope, addressWidth, dataWidth, data,
             hasEnable, isSynchronous, isBusMode,
             enablePolarity, outputType)
         this.isVolatile = isVolatile
