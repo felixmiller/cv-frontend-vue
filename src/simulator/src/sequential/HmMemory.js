@@ -26,7 +26,7 @@ const snap10 = v => Math.round(v / 10) * 10
 
 export default class HmMemory extends CircuitElement {
     constructor(
-        x, y, scope = globalScope, dir = 'RIGHT',
+        x, y, scope = globalScope,
         addressWidth = 2, dataWidth = 4, data = null,
         hasEnable = false, isSynchronous = false, isBusMode = false,
         enablePolarity = 'high', outputType = 'pushpull'
@@ -524,7 +524,7 @@ export default class HmMemory extends CircuitElement {
     // -- Property setters (mutableProperties) ---------------------------------
 
     _rebuildElement(...args) {
-        const obj = new this.constructor(this.x, this.y, this.scope, this.direction, ...args)
+        const obj = new this.constructor(this.x, this.y, this.scope, ...args)
         this.cleanDelete()
         simulationArea.lastSelected = obj
         return obj
